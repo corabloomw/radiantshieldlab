@@ -16,14 +16,31 @@ void absolute_diff() {
     (void)diff;
 }
 
+void integer_power() {
+    int base = 2, exp = 8;
+    int power = 1;
+    for (int i = 0; i < exp; ++i) power *= base;
+    (void)power;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int cobalt_harbor();
-extern "C" void cobalt_ripple();
-extern "C" void hidden_orbit();
+extern "C" void hidden_willow();
+extern "C" void ivory_compass();
+extern "C" void verdant_cove();
 
 int main() {
     count_spaces();
     absolute_diff();
-    cobalt_ripple();
-    hidden_orbit();
+    integer_power();
+    shift_left();
+    hidden_willow();
+    ivory_compass();
+    verdant_cove();
     return cobalt_harbor();
 }
