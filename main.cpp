@@ -1,19 +1,6 @@
 #include <string>
 #include <vector>
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
-void shift_left() {
-    unsigned int n = 7u;
-    unsigned int shifted = n << 4;
-    (void)shifted;
-}
-
 void count_spaces() {
     std::string text = "a b  c   d";
     int spaces = 0;
@@ -30,15 +17,13 @@ void absolute_diff() {
 }
 
 extern "C" int cobalt_harbor();
-extern "C" void lucid_crescent();
-extern "C" void subtle_fjord();
+extern "C" void cobalt_ripple();
+extern "C" void hidden_orbit();
 
 int main() {
-    integer_power();
-    shift_left();
     count_spaces();
     absolute_diff();
-    lucid_crescent();
-    subtle_fjord();
+    cobalt_ripple();
+    hidden_orbit();
     return cobalt_harbor();
 }
